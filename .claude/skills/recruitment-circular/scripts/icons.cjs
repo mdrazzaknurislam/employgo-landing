@@ -44,6 +44,10 @@ const ICONS = {
   ),
   shield: stroke('<path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>'),
   star: stroke('<path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1L12 17l-5.4 2.8 1-6.1L3.2 9.4l6.1-.8Z"/>'),
+  mason: stroke('<path d="M3 20h18"/><path d="M4 16h7v4H4zM11 16h7v4h-7zM7.5 12h7v4h-7z"/><path d="m15 5 5 5-2 2-5-5z"/><path d="m14 6-3 3"/>'),
+  electric: stroke('<path d="M13 2 5 13.5h6L10 22l8-11.5h-6Z"/>'),
+  worker: stroke('<path d="M6 11a6 6 0 0 1 12 0"/><path d="M4.5 11h15"/><path d="M12 5v2.5"/><path d="M8 12.5a4 4 0 0 0 8 0"/><path d="M5 21c.8-3 3.6-5 7-5s6.2 2 7 5"/>'),
+  euro: stroke('<path d="M17.5 6.5A7 7 0 1 0 17.5 17.5"/><path d="M4 10.5h9M4 13.5h9"/>'),
   warning: stroke('<path d="M12 3.5 2.5 20h19Z"/><path d="M12 10v4.5"/><circle cx="12" cy="17.3" r=".7" fill="currentColor"/>'),
 };
 
@@ -56,6 +60,18 @@ ICONS.saudiEmblem = `<svg viewBox="0 0 64 64" fill="currentColor">
   <path d="M10 52c10-1 26-7 38-17l1.6 1.8C38 47 21 53 10.6 53.6z"/><path d="M54 52c-10-1-26-7-38-17l-1.6 1.8C26 47 43 53 53.4 53.6z"/>
   <rect x="45" y="31" width="7" height="2.4" rx="1" transform="rotate(42 48.5 32.2)"/><rect x="12" y="31" width="7" height="2.4" rx="1" transform="rotate(-42 15.5 32.2)"/>
 </svg>`;
+
+// Country flags for the header emblem (plain tricolours / simple shapes only).
+const tri = (a, b, c, vertical = true) => vertical
+  ? `<svg viewBox="0 0 60 40"><rect width="20" height="40" fill="${a}"/><rect x="20" width="20" height="40" fill="${b}"/><rect x="40" width="20" height="40" fill="${c}"/></svg>`
+  : `<svg viewBox="0 0 60 40"><rect width="60" height="13.4" fill="${a}"/><rect y="13.3" width="60" height="13.4" fill="${b}"/><rect y="26.6" width="60" height="13.4" fill="${c}"/></svg>`;
+ICONS.flagItaly = tri("#009246", "#ffffff", "#ce2b37");
+ICONS.flagRomania = tri("#002b7f", "#fcd116", "#ce1126");
+ICONS.flagHungary = tri("#ce2939", "#ffffff", "#477050", false);
+ICONS.flagBulgaria = tri("#ffffff", "#00966e", "#d62612", false);
+ICONS.flagRussia = tri("#ffffff", "#0039a6", "#d52b1e", false);
+ICONS.flagPoland = `<svg viewBox="0 0 60 40"><rect width="60" height="20" fill="#fff"/><rect y="20" width="60" height="20" fill="#dc143c"/></svg>`;
+ICONS.flagJapan = `<svg viewBox="0 0 60 40"><rect width="60" height="40" fill="#fff"/><circle cx="30" cy="20" r="12" fill="#bc002d"/></svg>`;
 
 // Decorative coffee bean for the coffee theme.
 ICONS.bean = `<svg viewBox="0 0 24 32"><ellipse cx="12" cy="16" rx="10" ry="14" fill="currentColor"/><path d="M12 3c-4 6 4 12 0 26" stroke="rgba(0,0,0,.35)" stroke-width="2" fill="none"/></svg>`;

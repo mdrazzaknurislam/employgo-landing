@@ -47,7 +47,7 @@ const fileUrl = (p) => {
 function header() {
   const visa = spec.visaCode ? `<div class="visa"><small>Visa Code</small><b>${esc(spec.visaCode)}</b></div>` : "";
   return `<header class="header">
-    <div class="emblem">${ic(spec.emblem || "saudiEmblem")}</div>
+    <div class="emblem${String(spec.emblem || "").startsWith("flag") ? " flag" : ""}">${ic(spec.emblem || "saudiEmblem")}</div>
     <div class="titles">
       ${spec.kicker ? `<div class="kicker" data-fit>${esc(spec.kicker)}</div>` : ""}
       <div class="title bn" data-fit>${esc(spec.title)}</div>
@@ -67,6 +67,12 @@ function photos() {
 }
 
 function jobcard() {
+  if (spec.jobs && spec.jobs.length) {
+    // several positions: one pill row each, "title - count"
+    return `<section class="jobs">${spec.jobs
+      .map((j) => `<div class="jobrow"><div class="badge">${ic(j.icon || spec.icon || "worker")}</div><div class="jn" data-fit>${esc(j.title)}${j.count ? ` - <b>${esc(j.count)}</b>` : ""}</div></div>`)
+      .join("")}</section>`;
+  }
   if (!spec.job) return "";
   return `<section class="jobcard">
     <div class="badge">${ic(spec.icon || "briefcase")}</div>

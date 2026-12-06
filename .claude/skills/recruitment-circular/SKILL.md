@@ -24,7 +24,7 @@ headless Chromium. Fonts (Anek Bangla, Hind Siliguri, Oswald, Poppins) ship in
      (Reels, Stories, WhatsApp status — most room), `classic` 1200×1600 (3:4),
      `square` 1080×1080 (only for short circulars).
 3. **Write the spec** to a working folder (not inside this skill), starting from
-   `examples/barista.json` or `examples/carwash.json`. Photos are file paths
+   `examples/barista.json`, `examples/carwash.json` or `examples/italy.json` (two positions, Italy flag). Photos are file paths
    relative to the spec.
 4. **Render:**
    ```bash
@@ -49,10 +49,11 @@ headless Chromium. Fonts (Anek Bangla, Hind Siliguri, Oswald, Poppins) ship in
 | `title` | big header line (auto-shrinks to fit) | `"BARISTA - KYAN \| DUNKIN"` / `"Saudi Arabia"` |
 | `highlight` | second header line | `"1/2 MILLION"`, `"সৌদি আরবে জরুরি নিয়োগ"` |
 | `visaCode` | optional badge, top right | `"1234567"` |
-| `emblem` | header icon, default Saudi palm-and-swords | `"plane"` for other countries |
-| `icon` | job icon (badge, and hero tile when no photos) | `coffee` `carwash` `car` `truck` `chef` `cleaning` `tools` `shield` `briefcase` |
+| `emblem` | header icon, default Saudi palm-and-swords. Flags: `flagItaly flagRomania flagHungary flagBulgaria flagRussia flagPoland flagJapan`; else `plane` | `"flagItaly"` |
+| `icon` | job icon (badge, and hero tile when no photos) | `coffee` `carwash` `car` `truck` `chef` `cleaning` `tools` `shield` `briefcase` `worker` `mason` `electric` |
 | `photos` | 0–3 image paths. 3 = hexagon row (coffee) / cards (royal) | `["p1.jpg","p2.jpg"]` |
 | `job.en`, `job.bn` | job card title and Bangla subtitle | `"Car Wash Driver"`, `"(কার ওয়াশ কাম ড্রাইভার)"` |
+| `jobs` | several positions instead of `job`: pill rows of `icon`, `title`, `count` | `{"icon":"mason","title":"রাজ মিস্ত্রী","count":"৭০ জন"}` |
 | `stats` | up to 3 tiles: `icon`, `label`, `value`, `unit` | `{"icon":"salary","label":"বেতন","value":"১৫০০","unit":"সৌদি রিয়াল"}` |
 | `details` | job-condition bullets; `{"text":…,"warn":true}` shows in red with a warning mark | `"খাবার নিজের, থাকা ফ্রি"` |
 | `detailsTitle` | default `চাকরির বিবরণ` | |
@@ -62,7 +63,7 @@ headless Chromium. Fonts (Anek Bangla, Hind Siliguri, Oswald, Poppins) ship in
 | `agency` | `{"name","license","address"}`; licence renders as `RL-…` | |
 | `footer` | 1–3 short taglines joined with • | `["বৈধ ভিসা","দ্রুত ফ্লাইট"]` |
 
-Stat icons: `salary clock home food bus medical idcard calendar plane language check star shield`.
+Stat icons: `salary euro clock home food bus medical idcard calendar plane language check star shield`.
 A stat whose `value` has no digits (e.g. `"কোম্পানি প্রদান করবে"`) is set smaller and may wrap.
 
 ## Writing rules

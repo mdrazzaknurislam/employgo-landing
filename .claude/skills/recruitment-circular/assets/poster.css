@@ -45,7 +45,7 @@ body { width: var(--w); height: var(--h); overflow: hidden; }
 .header .emblem { flex: 0 0 auto; width: 104px; height: 104px; display: grid; place-items: center; }
 .header .emblem .ico { width: 70px; height: 70px; }
 .header .titles { flex: 1 1 auto; min-width: 0; }
-.kicker { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 30px; letter-spacing: .5px; line-height: 1.1; }
+.kicker { font-family: "Poppins", "Anek Bangla", sans-serif; font-weight: 600; font-size: 30px; letter-spacing: .5px; line-height: 1.1; }
 .title { font-weight: 700; line-height: 1.02; white-space: nowrap; }
 .highlight { font-weight: 700; line-height: 1.05; white-space: nowrap; }
 .visa { flex: 0 0 auto; text-align: center; padding: 12px 18px; border-radius: 14px; font-family: "Poppins", sans-serif; }
@@ -68,8 +68,24 @@ body { width: var(--w); height: var(--h); overflow: hidden; }
 .jobcard .badge { flex: 0 0 auto; width: 100px; height: 100px; border-radius: 50%; display: grid; place-items: center; }
 .jobcard .badge .ico { width: 58px; height: 58px; }
 .jobcard .jt { flex: 1 1 auto; min-width: 0; }
-.jobcard .en { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 58px; line-height: 1.05; white-space: nowrap; }
+.jobcard .en { font-family: "Poppins", "Anek Bangla", sans-serif; font-weight: 800; font-size: 58px; line-height: 1.05; white-space: nowrap; }
 .jobcard .bnt { font-size: 38px; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+
+/* ---------- several positions (jobs[]) ---------- */
+.jobs { margin: 0 48px; display: flex; flex-direction: column; gap: 14px; }
+.jobrow { display: flex; align-items: center; gap: 22px; padding: 12px 26px 12px 14px; border-radius: 999px; }
+.jobrow .badge { flex: 0 0 auto; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; }
+.jobrow .badge .ico { width: 50px; height: 50px; }
+.jobrow .jn { flex: 1 1 auto; min-width: 0; font-family: "Anek Bangla", "Poppins", sans-serif; font-weight: 700; font-size: 46px; line-height: 1.15; white-space: nowrap; }
+.jobrow .jn b { font-weight: 800; }
+.theme-royal .jobrow { background: #fff; border: 3px solid #d7e3f1; box-shadow: 0 8px 20px rgba(15,42,82,.12); }
+.theme-royal .jobrow .badge { background: #d4161e; color: #fff; }
+.theme-royal .jobrow .jn { color: #0f2a52; }
+.theme-royal .jobrow .jn b { color: #d4161e; }
+.theme-coffee .jobrow { background: rgba(255,250,240,.75); border: 3px solid #d8b48a; }
+.theme-coffee .jobrow .badge { background: #3d2316; color: #f0c58f; }
+.theme-coffee .jobrow .jn b { color: #8a4f22; }
+.size-story .jobrow .jn { font-size: 52px; }
 
 /* ---------- stat strip ---------- */
 .stats { margin: 0 48px; display: flex; border-radius: 24px; padding: 18px 10px; }
@@ -98,7 +114,7 @@ body { width: var(--w); height: var(--h); overflow: hidden; }
 /* ---------- contact & footer ---------- */
 .contact { margin: 0 48px; display: flex; align-items: center; justify-content: center; gap: 22px; padding: 18px 30px; border-radius: 24px; }
 .contact .ico { flex: 0 0 auto; width: 56px; height: 56px; }
-.contact .nums { font-family: "Oswald", "Poppins", sans-serif; font-weight: 700; font-size: 54px; line-height: 1.05; white-space: nowrap; letter-spacing: .5px; }
+.contact .nums { font-family: "Oswald", "Poppins", "Anek Bangla", sans-serif; font-weight: 700; font-size: 54px; line-height: 1.05; white-space: nowrap; letter-spacing: .5px; }
 .agency { text-align: center; font-size: 28px; font-weight: 600; line-height: 1.25; margin: -8px 48px 0; }
 .footer { display: flex; justify-content: center; flex-wrap: nowrap; gap: 14px; font-size: 26px; font-weight: 500; white-space: nowrap; margin: -6px 40px 0; }
 .footer .dot { opacity: .6; }
@@ -111,7 +127,7 @@ body { width: var(--w); height: var(--h); overflow: hidden; }
 .theme-coffee .header { background: linear-gradient(180deg, #3d2316, #2c180f); color: #f5e1c0; box-shadow: 0 10px 30px rgba(60,30,10,.35); }
 .theme-coffee .header .emblem { background: #1f6b3a; border-radius: 10px; color: #f5e1c0; width: 120px; height: 84px; box-shadow: 0 4px 10px rgba(0,0,0,.4); }
 .theme-coffee .header .emblem .ico { width: 54px; height: 54px; }
-.theme-coffee .kicker { color: #e3b67c; text-transform: uppercase; font-family: "Oswald", sans-serif; letter-spacing: 2px; }
+.theme-coffee .kicker { color: #e3b67c; text-transform: uppercase; font-family: "Oswald", "Anek Bangla", sans-serif; letter-spacing: 2px; }
 .theme-coffee .title { font-family: "Oswald", "Anek Bangla", sans-serif; text-transform: uppercase; font-size: 84px; }
 .theme-coffee .highlight { font-family: "Oswald", "Anek Bangla", sans-serif; font-size: 64px; color: #f5e1c0; }
 .theme-coffee .visa { background: #f5e1c0; color: #3a2216; }
@@ -120,7 +136,7 @@ body { width: var(--w); height: var(--h); overflow: hidden; }
 .theme-coffee .icon-hero .inner { background: radial-gradient(circle, #5a3420, #2c180f); color: #f0c58f; }
 .theme-coffee .jobcard { background: rgba(255,250,240,.75); border: 3px solid #d8b48a; }
 .theme-coffee .jobcard .badge { background: #3d2316; color: #f0c58f; }
-.theme-coffee .jobcard .en { color: #3a2216; font-family: "Oswald", sans-serif; font-weight: 700; text-transform: uppercase; }
+.theme-coffee .jobcard .en { color: #3a2216; font-family: "Oswald", "Anek Bangla", sans-serif; font-weight: 700; text-transform: uppercase; }
 .theme-coffee .jobcard .bnt { color: var(--accent2); }
 .theme-coffee .stats { background: rgba(255,250,240,.75); border: 3px solid #d8b48a; }
 .theme-coffee .stat .ico { color: #7a4421; }
@@ -142,6 +158,8 @@ body { width: var(--w); height: var(--h); overflow: hidden; }
 .theme-royal .header { margin: 28px 36px 0; border-radius: 34px; background: linear-gradient(160deg, #143a72, #0b2550); color: #fff; box-shadow: 0 14px 30px rgba(11,37,80,.35); border: 3px solid rgba(255,255,255,.6); }
 .theme-royal .header .emblem { color: #f2b705; }
 .theme-royal .header .emblem .ico { width: 96px; height: 96px; }
+.header .emblem.flag .ico { width: 110px; height: 74px; box-shadow: 0 4px 12px rgba(0,0,0,.35); border-radius: 6px; overflow: hidden; }
+.theme-coffee .header .emblem.flag { background: none; box-shadow: none; }
 .theme-royal .kicker { color: #fff; }
 .theme-royal .title { font-family: "Poppins", "Anek Bangla", sans-serif; font-weight: 800; font-size: 78px; color: #f6be1a; }
 .theme-royal .highlight { font-family: "Poppins", "Anek Bangla", sans-serif; font-weight: 600; font-size: 38px; color: #fff; }
