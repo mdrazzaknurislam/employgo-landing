@@ -1,0 +1,180 @@
+/* Recruitment circular poster. Two themes share one layout:
+   .theme-coffee  warm brown/cream, hexagon photos, bean bullets (the barista circular)
+   .theme-royal   navy/gold/red, rounded cards, check bullets (the car-wash circular)
+   Sizes are set on .poster by render.cjs (--w / --h). Everything is laid out at 1080px wide. */
+
+@font-face { font-family: "Anek Bangla"; font-weight: 600; src: url(fonts/anek-bangla-bengali-600-normal.woff2) format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Anek Bangla"; font-weight: 700; src: url(fonts/anek-bangla-bengali-700-normal.woff2) format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Anek Bangla"; font-weight: 800; src: url(fonts/anek-bangla-bengali-800-normal.woff2) format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Anek Bangla"; font-weight: 600; src: url(fonts/anek-bangla-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Anek Bangla"; font-weight: 700; src: url(fonts/anek-bangla-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Anek Bangla"; font-weight: 800; src: url(fonts/anek-bangla-latin-800-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 400; src: url(fonts/hind-siliguri-bengali-400-normal.woff2) format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 500; src: url(fonts/hind-siliguri-bengali-500-normal.woff2) format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 600; src: url(fonts/hind-siliguri-bengali-600-normal.woff2) format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 700; src: url(fonts/hind-siliguri-bengali-700-normal.woff2) format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 400; src: url(fonts/hind-siliguri-latin-400-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 500; src: url(fonts/hind-siliguri-latin-500-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 600; src: url(fonts/hind-siliguri-latin-600-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Hind Siliguri"; font-weight: 700; src: url(fonts/hind-siliguri-latin-700-normal.woff2) format("woff2"); unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: "Oswald"; font-weight: 600; src: url(fonts/oswald-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Oswald"; font-weight: 700; src: url(fonts/oswald-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 500; src: url(fonts/poppins-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 600; src: url(fonts/poppins-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 700; src: url(fonts/poppins-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 800; src: url(fonts/poppins-latin-800-normal.woff2) format("woff2"); }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #222; }
+body { width: var(--w); height: var(--h); overflow: hidden; }
+
+.poster {
+  position: relative; width: var(--w); height: var(--h); overflow: hidden;
+  display: flex; flex-direction: column; gap: 26px; padding: 0 0 30px;
+  background: var(--bg); color: var(--ink);
+  font-family: "Hind Siliguri", sans-serif;
+  -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision;
+}
+.poster > * { position: relative; z-index: 2; }
+.deco { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.bn { font-family: "Anek Bangla", "Hind Siliguri", sans-serif; }
+.ico svg { width: 100%; height: 100%; display: block; }
+
+/* ---------- header ---------- */
+.header { display: flex; align-items: center; gap: 28px; padding: 34px 48px 30px; }
+.header .emblem { flex: 0 0 auto; width: 104px; height: 104px; display: grid; place-items: center; }
+.header .emblem .ico { width: 70px; height: 70px; }
+.header .titles { flex: 1 1 auto; min-width: 0; }
+.kicker { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 30px; letter-spacing: .5px; line-height: 1.1; }
+.title { font-weight: 700; line-height: 1.02; white-space: nowrap; }
+.highlight { font-weight: 700; line-height: 1.05; white-space: nowrap; }
+.visa { flex: 0 0 auto; text-align: center; padding: 12px 18px; border-radius: 14px; font-family: "Poppins", sans-serif; }
+.visa small { display: block; font-size: 20px; font-weight: 600; }
+.visa b { display: block; font-size: 30px; font-weight: 800; letter-spacing: 1px; }
+
+/* ---------- photos ---------- */
+.photos { flex: 1 1 0; min-height: 150px; display: flex; justify-content: center; align-items: center; gap: 22px; padding: 0 40px; }
+.frame { position: relative; height: 100%; max-height: 520px; aspect-ratio: 0.82; flex: 0 1 auto; }
+.frame .inner { position: absolute; inset: 9px; background-size: cover; background-position: center; }
+.photos.n1 .frame { aspect-ratio: 1.5; }
+.photos.n2 .frame { aspect-ratio: 1; }
+.photos.n3 .frame:nth-child(2) { max-height: 560px; transform: translateY(-14px); z-index: 2; }
+.photos.icon-hero .frame { aspect-ratio: 1; }
+.photos.icon-hero .inner { display: grid; place-items: center; }
+.photos.icon-hero .inner .ico { width: 52%; height: 52%; }
+
+/* ---------- job card ---------- */
+.jobcard { margin: 0 48px; display: flex; align-items: center; gap: 26px; padding: 20px 30px; border-radius: 26px; }
+.jobcard .badge { flex: 0 0 auto; width: 100px; height: 100px; border-radius: 50%; display: grid; place-items: center; }
+.jobcard .badge .ico { width: 58px; height: 58px; }
+.jobcard .jt { flex: 1 1 auto; min-width: 0; }
+.jobcard .en { font-family: "Poppins", sans-serif; font-weight: 800; font-size: 58px; line-height: 1.05; white-space: nowrap; }
+.jobcard .bnt { font-size: 38px; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+
+/* ---------- stat strip ---------- */
+.stats { margin: 0 48px; display: flex; border-radius: 24px; padding: 18px 10px; }
+.stat { flex: 1 1 0; display: flex; align-items: center; gap: 16px; padding: 4px 18px; min-width: 0; }
+.stat + .stat { border-left: 2px solid var(--rule); }
+.stat .ico { flex: 0 0 auto; width: 64px; height: 64px; }
+.stat .st { flex: 1 1 auto; min-width: 0; }
+.stat .lab { font-size: 28px; font-weight: 600; line-height: 1.15; }
+.stat .val { font-family: "Anek Bangla", "Poppins", sans-serif; font-size: 52px; font-weight: 800; line-height: 1; white-space: nowrap; }
+.stat .unit { font-size: 26px; font-weight: 600; line-height: 1.15; }
+.stat.textonly .val { font-size: 34px; font-weight: 700; white-space: normal; line-height: 1.15; }
+
+/* ---------- details & benefits ---------- */
+.lists { margin: 0 48px; display: flex; gap: 26px; }
+.list { flex: 1 1 0; min-width: 0; }
+.list h3 { font-weight: 700; font-size: 50px; line-height: 1.15; margin-bottom: 10px; }
+.list ul { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.list li { display: flex; align-items: flex-start; gap: 16px; font-size: 36px; font-weight: 600; line-height: 1.32; }
+.list li .bul { flex: 0 0 auto; width: 34px; height: 34px; margin-top: 7px; display: grid; place-items: center; border-radius: 50%; }
+.list li .bul .ico { width: 70%; height: 70%; }
+.list li.warn { color: var(--warn); }
+.lists.two .list li { font-size: 32px; }
+.lists.two .list h3 { font-size: 42px; }
+.list ul.cols2 { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; }
+
+/* ---------- contact & footer ---------- */
+.contact { margin: 0 48px; display: flex; align-items: center; justify-content: center; gap: 22px; padding: 18px 30px; border-radius: 24px; }
+.contact .ico { flex: 0 0 auto; width: 56px; height: 56px; }
+.contact .nums { font-family: "Oswald", "Poppins", sans-serif; font-weight: 700; font-size: 54px; line-height: 1.05; white-space: nowrap; letter-spacing: .5px; }
+.agency { text-align: center; font-size: 28px; font-weight: 600; line-height: 1.25; margin: -8px 48px 0; }
+.footer { display: flex; justify-content: center; flex-wrap: nowrap; gap: 14px; font-size: 26px; font-weight: 500; white-space: nowrap; margin: -6px 40px 0; }
+.footer .dot { opacity: .6; }
+
+/* ======================= theme: coffee ======================= */
+.theme-coffee {
+  --bg: radial-gradient(120% 70% at 85% 40%, #fbf3e6 0%, #f3e3cb 55%, #ead3b3 100%);
+  --ink: #3a2216; --accent: #b87634; --accent2: #8a4f22; --rule: #c9a67e; --warn: #8f1d14;
+}
+.theme-coffee .header { background: linear-gradient(180deg, #3d2316, #2c180f); color: #f5e1c0; box-shadow: 0 10px 30px rgba(60,30,10,.35); }
+.theme-coffee .header .emblem { background: #1f6b3a; border-radius: 10px; color: #f5e1c0; width: 120px; height: 84px; box-shadow: 0 4px 10px rgba(0,0,0,.4); }
+.theme-coffee .header .emblem .ico { width: 54px; height: 54px; }
+.theme-coffee .kicker { color: #e3b67c; text-transform: uppercase; font-family: "Oswald", sans-serif; letter-spacing: 2px; }
+.theme-coffee .title { font-family: "Oswald", "Anek Bangla", sans-serif; text-transform: uppercase; font-size: 84px; }
+.theme-coffee .highlight { font-family: "Oswald", "Anek Bangla", sans-serif; font-size: 64px; color: #f5e1c0; }
+.theme-coffee .visa { background: #f5e1c0; color: #3a2216; }
+.theme-coffee .frame { clip-path: polygon(50% 0, 100% 22%, 100% 78%, 50% 100%, 0 78%, 0 22%); background: linear-gradient(160deg, #d9a066, #7a4421); }
+.theme-coffee .frame .inner { clip-path: polygon(50% 0, 100% 22%, 100% 78%, 50% 100%, 0 78%, 0 22%); }
+.theme-coffee .icon-hero .inner { background: radial-gradient(circle, #5a3420, #2c180f); color: #f0c58f; }
+.theme-coffee .jobcard { background: rgba(255,250,240,.75); border: 3px solid #d8b48a; }
+.theme-coffee .jobcard .badge { background: #3d2316; color: #f0c58f; }
+.theme-coffee .jobcard .en { color: #3a2216; font-family: "Oswald", sans-serif; font-weight: 700; text-transform: uppercase; }
+.theme-coffee .jobcard .bnt { color: var(--accent2); }
+.theme-coffee .stats { background: rgba(255,250,240,.75); border: 3px solid #d8b48a; }
+.theme-coffee .stat .ico { color: #7a4421; }
+.theme-coffee .stat .val { color: #8a4f22; }
+.theme-coffee .list h3 { color: #6e3a1a; }
+.theme-coffee .lists.one .list h3 { text-align: center; }
+.theme-coffee .lists.one { padding-left: 110px; }
+.theme-coffee .list li .bul { background: none; color: #5b3220; border-radius: 0; }
+.theme-coffee .list li .bul .ico { width: 82%; height: 100%; transform: rotate(-30deg); }
+.theme-coffee .list li.warn .bul .ico { width: 100%; transform: none; }
+.theme-coffee .contact { background: linear-gradient(180deg, #4a2b1b, #2e1a10); color: #f5e1c0; box-shadow: 0 10px 26px rgba(60,30,10,.35); }
+.theme-coffee .footer, .theme-coffee .agency { color: #4a2b1b; }
+
+/* ======================= theme: royal ======================= */
+.theme-royal {
+  --bg: linear-gradient(170deg, #dcebf8 0%, #f4f9fe 45%, #e6f0fa 100%);
+  --ink: #0f2a52; --accent: #e3a400; --accent2: #d4161e; --rule: #b9cbe0; --warn: #c0121a;
+}
+.theme-royal .header { margin: 28px 36px 0; border-radius: 34px; background: linear-gradient(160deg, #143a72, #0b2550); color: #fff; box-shadow: 0 14px 30px rgba(11,37,80,.35); border: 3px solid rgba(255,255,255,.6); }
+.theme-royal .header .emblem { color: #f2b705; }
+.theme-royal .header .emblem .ico { width: 96px; height: 96px; }
+.theme-royal .kicker { color: #fff; }
+.theme-royal .title { font-family: "Poppins", "Anek Bangla", sans-serif; font-weight: 800; font-size: 78px; color: #f6be1a; }
+.theme-royal .highlight { font-family: "Poppins", "Anek Bangla", sans-serif; font-weight: 600; font-size: 38px; color: #fff; }
+.theme-royal .visa { background: #fff; color: #0f2a52; border: 3px solid #d4161e; }
+.theme-royal .frame { border-radius: 30px; background: linear-gradient(160deg, #ffffff, #b9cde6); box-shadow: 0 12px 26px rgba(15,42,82,.25); }
+.theme-royal .frame .inner { border-radius: 23px; }
+.theme-royal .icon-hero .inner { background: radial-gradient(circle, #1d4c8f, #0b2550); color: #f6be1a; }
+.theme-royal .jobcard { background: #fff; border: 3px solid #d7e3f1; box-shadow: 0 10px 24px rgba(15,42,82,.15); }
+.theme-royal .jobcard .badge { border: 5px solid #0f2a52; color: #0f2a52; }
+.theme-royal .jobcard .en { color: #0f2a52; }
+.theme-royal .jobcard .bnt { color: #0f2a52; }
+.theme-royal .stats { background: #fff; border: 3px solid #cfe0f2; box-shadow: 0 10px 24px rgba(15,42,82,.12); }
+.theme-royal .stat .ico { color: #0f2a52; }
+.theme-royal .stat .val { color: #d4161e; }
+.theme-royal .list { background: #fff; border-radius: 26px; border: 3px solid #f2c94c; padding: 18px 26px 22px; box-shadow: 0 10px 24px rgba(15,42,82,.1); }
+.theme-royal .list h3 { display: inline-block; background: linear-gradient(180deg, #ffd84d, #f2b705); color: #0f2a52; padding: 0 26px; border-radius: 999px; }
+.theme-royal .list li .bul { background: #0f2a52; color: #f6be1a; }
+.theme-royal .contact { background: linear-gradient(160deg, #143a72, #0b2550); color: #fff; box-shadow: 0 12px 26px rgba(11,37,80,.3); }
+.theme-royal .contact .ico { color: #f6be1a; }
+.theme-royal .footer, .theme-royal .agency { color: #0f2a52; }
+
+/* ======================= tall sizes: more room, bigger type ======================= */
+.size-story { gap: 34px; }
+.size-story .header { padding-top: 60px; padding-bottom: 44px; }
+.size-story .jobcard .en { font-size: 68px; }
+.size-story .jobcard .bnt { font-size: 44px; }
+.size-story .stats { padding: 26px 10px; }
+.size-story .stat .val { font-size: 60px; }
+.size-story .stat.textonly .val { font-size: 38px; }
+.size-story .list h3 { font-size: 58px; }
+.size-story .list li { font-size: 42px; }
+.size-story .lists.two .list li { font-size: 36px; }
+.size-story .contact .nums { font-size: 58px; }
+.size-story .footer { font-size: 30px; margin-bottom: 20px; }
+.size-classic .list li { font-size: 40px; }
+.size-classic .list h3 { font-size: 54px; }

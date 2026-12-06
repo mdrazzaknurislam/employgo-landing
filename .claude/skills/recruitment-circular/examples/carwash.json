@@ -1,0 +1,20 @@
+{
+  "theme": "royal",
+  "size": "portrait",
+  "kicker": "Urgent Recruitment",
+  "title": "Saudi Arabia",
+  "highlight": "সৌদি আরবে জরুরি নিয়োগ",
+  "visaCode": "",
+  "icon": "carwash",
+  "photos": [],
+  "job": { "en": "Car Wash Driver", "bn": "(কার ওয়াশ কাম ড্রাইভার)" },
+  "stats": [
+    { "icon": "salary", "label": "বেতন", "value": "1,200", "unit": "সৌদি রিয়াল" },
+    { "icon": "clock", "label": "ডিউটি", "value": "12", "unit": "ঘণ্টা" },
+    { "icon": "home", "label": "থাকা", "value": "কোম্পানি প্রদান করবে" }
+  ],
+  "benefitsTitle": "সুবিধাসমূহ",
+  "benefits": ["ফ্রি থাকা ব্যবস্থা", "ইকামা ও ওয়ার্ক পারমিট", "মেডিকেল সুবিধা", "পরিবহন সুবিধা"],
+  "contact": { "label": "Call", "phones": ["01XXXXXXXXX"] },
+  "footer": ["বৈধ ভিসা", "দ্রুত ফ্লাইট", "বিশ্বস্ত এজেন্সি"]
+}

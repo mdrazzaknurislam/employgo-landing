@@ -1,0 +1,24 @@
+{
+  "theme": "coffee",
+  "size": "portrait",
+  "kicker": "Saudi Arabia · Urgent",
+  "title": "BARISTA - KYAN | DUNKIN",
+  "highlight": "1/2 MILLION",
+  "icon": "coffee",
+  "photos": [],
+  "job": { "en": "Barista", "bn": "বারিস্তা — ক্যাফে ও কফি শপ" },
+  "stats": [
+    { "icon": "salary", "label": "বেতন", "value": "১৫০০", "unit": "সৌদি রিয়াল" },
+    { "icon": "clock", "label": "ডিউটি", "value": "১০-১২", "unit": "ঘণ্টা / ৬ দিন" },
+    { "icon": "idcard", "label": "ইকামা", "value": "৩+১২+১২", "unit": "মাস" }
+  ],
+  "detailsTitle": "চাকরির বিবরণ",
+  "details": [
+    "খাবার নিজের, থাকা ও যাতায়াত ফ্রি",
+    "স্মার্ট ও ইংরেজিতে ইন্টারভিউ আবশ্যক",
+    "গামাকা ও তাকামুল ফ্রি",
+    { "text": "পালিয়ে গেলে ৩ লাখ টাকা জরিমানা", "warn": true }
+  ],
+  "contact": { "label": "Call", "phones": ["01777412247", "01988660070-75"] },
+  "footer": ["আধুনিক ২০২৬", "প্রিমিয়াম জব অফার", "ক্যাফে পরিবেশে কাজের সুযোগ"]
+}
